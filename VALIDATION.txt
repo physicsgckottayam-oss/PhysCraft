@@ -1,0 +1,57 @@
+solid-state 4 cards passed
+thermal 4 cards passed
+materials-science 4 cards passed
+materials-characterisation 4 cards passed
+stefan mobile layout, acquisition, graph, feedback, CSV blob and restoration passed
+dynamic_thermal mobile layout, acquisition, graph, feedback, CSV blob and restoration passed
+blackbody mobile layout, acquisition, graph, feedback, CSV blob and restoration passed
+dsc mobile layout, acquisition, graph, feedback, CSV blob and restoration passed
+quincke mobile layout, acquisition, graph, feedback, CSV blob and restoration passed
+dielectric_liquids mobile layout, acquisition, graph, feedback, CSV blob and restoration passed
+xrd mobile layout, acquisition, graph, feedback, CSV blob and restoration passed
+williamson_hall mobile layout, acquisition, graph, feedback, CSV blob and restoration passed
+tauc mobile layout, acquisition, graph, feedback, CSV blob and restoration passed
+zeeman mobile layout, acquisition, graph, feedback, CSV blob and restoration passed
+hall_effect legacy mobile recording and restoration passed
+e_k_silicon legacy mobile recording and restoration passed
+four_probe_band_gap legacy mobile recording and restoration passed
+dielectric_curie_weiss legacy mobile recording and restoration passed
+photoconductivity legacy mobile recording and restoration passed
+bh_curve legacy mobile recording and restoration passed
+bh_curve.html desktop passed
+blackbody.html desktop passed
+dielectric_curie_weiss.html desktop passed
+dielectric_liquids.html desktop passed
+dsc.html desktop passed
+dynamic_thermal.html desktop passed
+e_k_silicon.html desktop passed
+four_probe_band_gap.html desktop passed
+hall_effect.html desktop passed
+index.html desktop passed
+materials-characterisation.html desktop passed
+materials-science.html desktop passed
+photoconductivity.html desktop passed
+quincke.html desktop passed
+solid-state.html desktop passed
+stefan.html desktop passed
+tauc.html desktop passed
+thermal.html desktop passed
+williamson_hall.html desktop passed
+xrd.html desktop passed
+zeeman.html desktop passed
+Browser navigation to localhost and fixture HTTPS blocked by environment. Actual HTML, CSS, JavaScript exercised in Chromium set_content fixtures, with storage and download mocked. Live navigation, actual localStorage, downloaded CSV files and service worker offline use need verification on deployment.
+
+Numeric model regression: 99 result-bearing test cases.
+Stefan constant recovered within 1%.
+Dynamic thermal conductivity: 12 combinations recovered within 2%.
+Blackbody: 6 temperature/resolution combinations recovered Wien constant within 5%.
+DSC: 8 specimen/heating combinations recovered peak temperature and enthalpy within 2%.
+Quincke: both sample susceptibilities recovered within 2%.
+Liquid dielectric cell: all 3 liquid permittivities recovered within 1%.
+XRD: 24 sample/scan combinations recovered lattice parameter within 1%.
+Williamson–Hall: 36 combinations gave positive size and strain; worst relative deviation 9.11% (finite resolution).
+Tauc: all 3 specimens with proper fit intervals recovered gap within 1%.
+Zeeman: 6 resolved-field/polarizer cases recovered e/m within 4%; zero field and π-only cases suppressed splitting result.
+Service worker simulation: 32 cached entries; all 21 pages served with network disabled; old PhysCraft cache removed, unrelated cache retained.
+
+Static checks: all local navigation and asset paths resolve; no duplicate HTML IDs; no old institution or external counter references; original six inline scripts preserved byte-for-byte as prefixes, with storage additions appended.
