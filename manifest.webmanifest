@@ -2,7 +2,7 @@
   "name": "PhysCraft \u2014 Virtual Physics Laboratory",
   "short_name": "PhysCraft",
   "description": "Explore Physics Through Experiment",
-  "id": "./",
+  "id": "/PhysCraft/",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
