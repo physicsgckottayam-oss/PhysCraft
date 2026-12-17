@@ -1,5 +1,5 @@
 /* PhysCraft: multi-page offline application. Increment VERSION for app updates. */
-const VERSION = 'v1.2';
+const VERSION = 'v1.3';
 const CACHE = 'physcraft-' + VERSION;
 const SHELL = [
   './', 'index.html', 'solid-state.html', 'thermal.html',
